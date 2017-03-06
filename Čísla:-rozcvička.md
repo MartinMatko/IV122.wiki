@@ -4,16 +4,14 @@
 ![](https://github.com/MartinMatko/IV122/blob/master/images1/scalar1.jpg)
 
 ## B) Ulamova spirála
-![](https://github.com/MartinMatko/IV122/blob/master/images1/ulam.png.jpg)
-čísla delitelná 4
-![](https://github.com/MartinMatko/IV122/blob/master/images1/ulamWithDividing4.png.jpg)
-čísla delitelná 5
+![](https://github.com/MartinMatko/IV122/blob/master/images1/ulam.png)
+### čísla delitelná 4
+![](https://github.com/MartinMatko/IV122/blob/master/images1/ulamWithDividing4.png)
+### čísla delitelná 5
 ![](https://github.com/MartinMatko/IV122/blob/master/images1/ulamWithDividing5.png)
-čísla delitelná 8
-![](https://github.com/MartinMatko/IV122/blob/master/images1/ulamWithDividing8.png)
-čísla delitelná 13
+### čísla delitelná 13
 ![](https://github.com/MartinMatko/IV122/blob/master/images1/ulamWithDividing13.png)
-čísla delitelná 128
+### čísla delitelná 128
 ![](https://github.com/MartinMatko/IV122/blob/master/images/ulamWithDividing128.png)
 ## C) Collatzova posloupnost
 ### počet kroků
