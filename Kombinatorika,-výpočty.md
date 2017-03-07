@@ -16,3 +16,11 @@
 ['A', 'A'], ['A', 'B'], ['A', 'C'], ['A', 'D'], ['B', 'B'], ['B', 'C'], ['B', 'D'], ['C', 'C'], ['C', 'D'], ['D', 'D']
 
 ##B) Pascalův trojúhelník
+
+##C) Přibližné umocňování
+Vylepšenie umocnenia celých čísel tým, že násobíme výsledky so sebou, pokiaľ je to možné a nie pôvodným číslom
+Umocňovanie, kde mocninou je zlomok implementované ako umocnenie na čitateľa a následné odmocnenie menovateľom pomocou metódou polenia intervalov.
+##D) Výpočet π
+3.143429317743641  Monte Carlo
+3.1415911572377984 Leibniz
+3.1415926535897927 Archimedes
