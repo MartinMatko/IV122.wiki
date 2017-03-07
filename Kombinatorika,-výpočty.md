@@ -16,7 +16,14 @@
 ['A', 'A'], ['A', 'B'], ['A', 'C'], ['A', 'D'], ['B', 'B'], ['B', 'C'], ['B', 'D'], ['C', 'C'], ['C', 'D'], ['D', 'D']
 
 ##B) Pascalův trojúhelník
-
+n = 256 d = 4
+![](https://github.com/MartinMatko/IV122/blob/master/images2/pascal256n4d.png)
+n = 256 d = 8
+![](https://github.com/MartinMatko/IV122/blob/master/images2/pascal256n8d.png)
+n = 30 d = 5
+![](https://github.com/MartinMatko/IV122/blob/master/images2/pascal30n5d.png)
+n = 23 d = 11
+![](https://github.com/MartinMatko/IV122/blob/master/images2/pascal23n11d.png)
 ##C) Přibližné umocňování
 Vylepšenie umocnenia celých čísel tým, že násobíme výsledky so sebou, pokiaľ je to možné a nie pôvodným číslom
 
