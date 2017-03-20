@@ -1,9 +1,9 @@
 ## A) Základní útvary
 ![](https://github.com/MartinMatko/IV122/blob/master/images4/circle_full.png)
 ![](https://github.com/MartinMatko/IV122/blob/master/images4/circle_with_width.png)
-![](https://github.com/MartinMatko/IV122/blob/master/images4/elipse_.png)
 ![](https://github.com/MartinMatko/IV122/blob/master/images4/spiral.png)
 ![](https://github.com/MartinMatko/IV122/blob/master/images4/triangle.png)
+![](https://github.com/MartinMatko/IV122/blob/master/images4/elipse.png)
 
 ## B) Mnohoúhelník
 ![](https://github.com/MartinMatko/IV122/blob/master/images4/polygon.png)
