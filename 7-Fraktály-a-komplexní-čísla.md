@@ -9,6 +9,8 @@
 ![](https://github.com/MartinMatko/IV122/blob/master/images7/newtonStepsPower3.png)
 ### Použitá rovnica z^6 - 1
 ![](https://github.com/MartinMatko/IV122/blob/master/images7/newtonPower6.png)
+### Rovnica z^6 - 1 Zoom
+![](https://github.com/MartinMatko/IV122/blob/master/images7/newtonZoom.png)
 ### A znovu ofarbenie podľa počtu krokov
 ![](https://github.com/MartinMatko/IV122/blob/master/images7/newtonStepsPower6.png)
 
