@@ -28,8 +28,8 @@
 ### Pre vyhladenie farieb mimo množinu som sa inšpiroval nasledovným: 
 https://linas.org/art-gallery/escape/smooth.html
 
-                smooth = steps + 1 - math.log(math.log(abs(z) + 1)) / math.log(2)
-                image.putpixel((i, j), hsv2rgb(smooth / 30, 1, 1))
+smooth = steps + 1 - math.log(math.log(abs(z) + 1)) / math.log(2)
+image.putpixel((i, j), hsv2rgb(smooth / 30, 1, 1))
 ### Vyhladenie podľa z
 ![](https://github.com/MartinMatko/IV122/blob/master/images7/mandelbrotColouredSmoothOnZ.png)
 
@@ -41,9 +41,9 @@ https://linas.org/art-gallery/escape/smooth.html
 
 ### Rovnica z^2 + c^4
 ![](https://github.com/MartinMatko/IV122/blob/master/images7/mandelbrotColouredZZCCCC.png)
-### Zoom na intervaly (-0.76, 0.1) na X-ovej osi a (-0.74, 0.12) na Y-ovej osi
+### Zoom na intervaly (-0.76, 0.1) na x-ovej osi a (-0.74, 0.12) na y-ovej osi
 ![](https://github.com/MartinMatko/IV122/blob/master/images7/mandelbrotColouredZoom.png)
-### Zoom na intervaly (-1.9, -1.6) na X-ovej osi a (-0.3, 0.3) na Y-ovej osi
+### Zoom na intervaly (-1.9, -1.6) na x-ovej osi a (-0.3, 0.3) na y-ovej osi
 ![](https://github.com/MartinMatko/IV122/blob/master/images7/mandelbrotColouredZoom1.png)
 
 ## Juliove množiny
@@ -56,8 +56,8 @@ https://linas.org/art-gallery/escape/smooth.html
 ### a=-0.5b=0.5
 ![](https://github.com/MartinMatko/IV122/blob/master/images7/julia-0.5b=0.5.png)
 ### a=0; b=0.8 Zoom
-![](https://github.com/MartinMatko/IV122/blob/master/images7/0b=0.8.png)
+![](https://github.com/MartinMatko/IV122/blob/master/images7/julia0b=0.8.png)
 ### a=0; b=0.9
-![](https://github.com/MartinMatko/IV122/blob/master/images7/0b=0.9.png)
+![](https://github.com/MartinMatko/IV122/blob/master/images7/julia0b=0.9.png)
 ### a=0; b=0.-9
-![](https://github.com/MartinMatko/IV122/blob/master/images7/0b=0.-9.png)
+![](https://github.com/MartinMatko/IV122/blob/master/images7/julia0b=0.-9.png)
