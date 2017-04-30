@@ -29,21 +29,15 @@ Pri analýze som zachytával:
 ## D) Bayesova věta a simulace
 Pozorovanie ukázalo, že simulácia je značne nepresná, so zvyšujúcim sa počtom kociek sa zvyšuje aj pravdepodobnosť, že tri šestky boli hodené pravou kockou a so zyšujúcim počtom hodou sa pravdepodobnosť zas znižuje.
 n = 10 x = 5
-
 From formula: 0.11560693641618498
-
 From simulation: 0.0
 
 n = 100 x = 3
-
 From formula: 31.428571428571427
-
 From simulation: 0.0
 
 n = 1000 x = 5
-
 From formula: 11.384615384615385
-
 From simulation: 50.0
 
 n = 10 000 x = 5
