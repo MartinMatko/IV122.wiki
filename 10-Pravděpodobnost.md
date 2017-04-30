@@ -27,7 +27,7 @@ Pri analýze som zachytával:
 ## C) Centrální limitní věta
 
 ## D) Bayesova věta a simulace
-Pozorovanie ukázalo, že simulácia je značne nepresná, so zvyšujúcim sa počtom kociek sa zvyšuje aj pravdepodobnosť, že tri šestky boli hodené pravou kockou a so zyšujúcim počtom hodou sa pravdepodobnosť zas znižuje.
+Pozorovanie ukázalo, že simulácia je značne nepresná, so zvyšujúcim sa počtom kociek sa zvyšuje aj pravdepodobnosť, že samé šestky boli hodené pravou kockou a so zyšujúcim sa počtom hodov sa pravdepodobnosť zas znižuje.
 
 n = 10 x = 5  
 From formula: 0.11560693641618498  
