@@ -25,6 +25,9 @@ Pri analýze som zachytával:
 7. Žiadne zistenie
 
 ## C) Centrální limitní věta
+https://github.com/MartinMatko/IV122/tree/master/images10/1.png
+https://github.com/MartinMatko/IV122/tree/master/images10/2.png
+https://github.com/MartinMatko/IV122/tree/master/images10/3.png
 
 ## D) Bayesova věta a simulace
 Pozorovanie ukázalo, že simulácia je značne nepresná, so zvyšujúcim sa počtom kociek sa zvyšuje aj pravdepodobnosť, že samé šestky boli hodené pravou kockou a so zyšujúcim sa počtom hodov sa pravdepodobnosť zas znižuje.
