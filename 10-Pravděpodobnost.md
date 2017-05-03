@@ -25,7 +25,7 @@ Pri analýze som zachytával:
 7. Žiadne zistenie
 
 ## C) Centrální limitní věta
-Vidíme, že histogram má tvar prinližne rovnaký ako normálna distribúcia.
+Vidíme, že histogram má tvar približne rovnaký ako normálna distribúcia.
 ![](https://github.com/MartinMatko/IV122/blob/master/images10/plot1.png)
 ![](https://github.com/MartinMatko/IV122/blob/master/images10/plot2.png)
 ![](https://github.com/MartinMatko/IV122/blob/master/images10/plot3.png)
