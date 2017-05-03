@@ -26,9 +26,9 @@ Pri analýze som zachytával:
 
 ## C) Centrální limitní věta
 Vidíme, že histogram má tvar prinližne rovnaký ako normálna distribúcia.
-https://github.com/MartinMatko/IV122/tree/master/images10/plot1.png
-https://github.com/MartinMatko/IV122/tree/master/images10/plot2.png
-https://github.com/MartinMatko/IV122/tree/master/images10/plot3.png
+![](https://github.com/MartinMatko/IV122/tree/master/images10/plot1.png)
+![](https://github.com/MartinMatko/IV122/tree/master/images10/plot2.png)
+![](https://github.com/MartinMatko/IV122/tree/master/images10/plot3.png)
 
 ## D) Bayesova věta a simulace
 Pozorovanie ukázalo, že simulácia je značne nepresná, so zvyšujúcim sa počtom kociek sa zvyšuje aj pravdepodobnosť, že samé šestky boli hodené pravou kockou a so zyšujúcim sa počtom hodov sa pravdepodobnosť zas znižuje.
