@@ -17,4 +17,8 @@ Dáta s normálnym rozložením  (v skutočnosti 0.2*x + 20 s odchýlkou 10)
 
 ![](https://github.com/MartinMatko/IV122/blob/master/images11/normal.png)
 
-B) Detekce shluků
+Vidíme, že uniformné rozloženie nám dá presnejší odhad pôvodnej priamky.
+
+## B) Detekce shluků
+Old faithful 
+![](https://github.com/MartinMatko/IV122/blob/master/images11/kmeans.png)
